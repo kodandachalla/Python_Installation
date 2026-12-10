@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Step-by-step guide to installing Python, Git and VS Code, setting up virtual environments and Jupyter notebooks.">
+  <meta name="theme-color" content="#f6f8fc">
+  <title>Python Installation Guide</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="#top"><span class="brand-icon" aria-hidden="true">&gt;_</span> Python Installation</a><a class="repo-link" href="https://github.com/kodandachalla/Python_Installation">GitHub repository <span aria-hidden="true">↗</span></a></div></header>
+  <div class="layout" id="top">
+    <aside class="sidebar"><nav aria-label="Guide contents"><p class="sidebar-label">ON THIS PAGE</p><a href="#step-1"><span class="nav-number">01</span><span>Download the software</span></a>
+<a href="#step-2"><span class="nav-number">02</span><span>Install Python</span></a>
+<a href="#step-3"><span class="nav-number">03</span><span>Install Git</span></a>
+<a href="#step-4"><span class="nav-number">04</span><span>Set up VS Code</span></a>
+<a href="#step-5"><span class="nav-number">05</span><span>Create a virtual environment and install libraries</span></a>
+<a href="#step-6"><span class="nav-number">06</span><span>Select the Jupyter Notebook kernel in VS Code</span></a>
+<a href="#step-7"><span class="nav-number">07</span><span>Alternative commands when Python is not added to PATH (Windows)</span></a>
+<a href="#step-8"><span class="nav-number">08</span><span>Alternative activation using Command Prompt</span></a>
+<a href="#step-9"><span class="nav-number">09</span><span>Exclude virtual environments from GitHub</span></a>
+<a href="#step-10"><span class="nav-number">10</span><span>Handling multiple Python versions (Windows)</span></a>
+<a href="#step-11"><span class="nav-number">11</span><span>Export a Jupyter Notebook to HTML</span></a></nav></aside>
+    <main id="main">
+      <div class="hero"><p class="eyebrow">DEVELOPER SETUP GUIDE</p><h1>Python installation<br class="desktop-break"> &amp; environment setup</h1><p class="hero-description">Install Python, Git and Visual Studio Code, create a virtual environment, and configure Jupyter notebooks.</p><div class="hero-meta"><span>11 steps</span><span>Windows · macOS · Linux</span></div></div>
+      <div class="intro"><strong>How to use this guide</strong><p>Use the commands appropriate for your operating system and terminal. Select <strong>Copy</strong> above any code block to copy its contents, then paste into your terminal or the indicated file.</p></div>
+      <div class="mobile-contents"><details><summary>Jump to a step</summary><nav aria-label="Mobile guide contents"><a href="#step-1"><span class="nav-number">01</span><span>Download the software</span></a>
+<a href="#step-2"><span class="nav-number">02</span><span>Install Python</span></a>
+<a href="#step-3"><span class="nav-number">03</span><span>Install Git</span></a>
+<a href="#step-4"><span class="nav-number">04</span><span>Set up VS Code</span></a>
+<a href="#step-5"><span class="nav-number">05</span><span>Create a virtual environment and install libraries</span></a>
+<a href="#step-6"><span class="nav-number">06</span><span>Select the Jupyter Notebook kernel in VS Code</span></a>
+<a href="#step-7"><span class="nav-number">07</span><span>Alternative commands when Python is not added to PATH (Windows)</span></a>
+<a href="#step-8"><span class="nav-number">08</span><span>Alternative activation using Command Prompt</span></a>
+<a href="#step-9"><span class="nav-number">09</span><span>Exclude virtual environments from GitHub</span></a>
+<a href="#step-10"><span class="nav-number">10</span><span>Handling multiple Python versions (Windows)</span></a>
+<a href="#step-11"><span class="nav-number">11</span><span>Export a Jupyter Notebook to HTML</span></a></nav></details></div>
+      <section aria-labelledby="step-1" class="guide-section"><h2 id="step-1">1. Download the software</h2>
+<ol>
+<li>Download <a href="https://www.python.org/downloads/" rel="noopener noreferrer" target="_blank">Python</a> for your operating system (Windows, macOS or Linux).</li>
+<li>Download <a href="https://git-scm.com/install/" rel="noopener noreferrer" target="_blank">Git</a>.</li>
+<li>Download <a href="https://code.visualstudio.com/download" rel="noopener noreferrer" target="_blank">Visual Studio Code</a>.</li>
+</ol>
+</section>
+<section aria-labelledby="step-2" class="guide-section"><h2 id="step-2">2. Install Python</h2>
+<p>Install Python. In the Windows installer, make sure to select <strong>Add Python 3.x to PATH</strong> and <strong>Install launcher for all users</strong>, if those options are available.</p>
+<figure><img alt="Python installation options" class="guide-image" decoding="async" loading="lazy" src="python_installation_images/python-installer.png"/><figcaption>Python installation options</figcaption></figure>
+</section>
+<section aria-labelledby="step-3" class="guide-section"><h2 id="step-3">3. Install Git</h2>
+<p>For Windows users, install Git and select the options shown below. Continue through the remaining installer screens.</p>
+<figure><img alt="Git installation options" class="guide-image" decoding="async" loading="lazy" src="python_installation_images/git-installer-1.png"/><figcaption>Git installation options</figcaption></figure>
+<figure><img alt="Additional Git installation options" class="guide-image" decoding="async" loading="lazy" src="python_installation_images/git-installer-2.png"/><figcaption>Additional Git installation options</figcaption></figure>
+</section>
+<section aria-labelledby="step-4" class="guide-section"><h2 id="step-4">4. Set up VS Code</h2>
+<p>Install and open VS Code. Locate the <strong>Terminal</strong> tab.</p>
+<figure><img alt="VS Code terminal menu" class="guide-image" decoding="async" loading="lazy" src="python_installation_images/vscode-terminal.png"/><figcaption>VS Code terminal menu</figcaption></figure>
+<p>Open <strong>Terminal → New Terminal</strong>. Press <code>Ctrl+Shift+P</code>, search for <code>Terminal: Select Default Profile</code> and press Enter.</p>
+<figure><img alt="Select default terminal profile" class="guide-image" decoding="async" loading="lazy" src="python_installation_images/select-default-profile.png"/><figcaption>Select default terminal profile</figcaption></figure>
+<p>Select Bash or Git Bash. On macOS, you can keep Zsh.</p>
+<figure><img alt="Select your shell" class="guide-image" decoding="async" loading="lazy" src="python_installation_images/select-shell.png"/><figcaption>Select your shell</figcaption></figure>
+<h3 id="check-the-python-version">Check the Python version</h3>
+<div class="code-block"><div class="code-toolbar"><span>Bash / terminal</span><button aria-label="Copy Bash / terminal code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-bash">python --version</code></pre></div>
+<p>If this does not show Python 3.x, try:</p>
+<div class="code-block"><div class="code-toolbar"><span>Bash / terminal</span><button aria-label="Copy Bash / terminal code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-bash">python3 --version</code></pre></div>
+<h3 id="check-the-pip-version">Check the pip version</h3>
+<div class="code-block"><div class="code-toolbar"><span>Bash / terminal</span><button aria-label="Copy Bash / terminal code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-bash">pip --version</code></pre></div>
+</section>
+<section aria-labelledby="step-5" class="guide-section"><h2 id="step-5">5. Create a virtual environment and install libraries</h2>
+<h3 id="install-virtualenv">Install virtualenv</h3>
+<p>The original guide includes this command (optional when using Python's built-in <code>venv</code> module):</p>
+<div class="code-block"><div class="code-toolbar"><span>Bash / terminal</span><button aria-label="Copy Bash / terminal code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-bash">pip install virtualenv</code></pre></div>
+<h3 id="create-the-environment">Create the environment</h3>
+<p>Run this command from the folder containing your project code:</p>
+<div class="code-block"><div class="code-toolbar"><span>Bash / terminal</span><button aria-label="Copy Bash / terminal code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-bash">python -m venv myenv_lab1</code></pre></div>
+<p>If you use <code>python3</code> instead of <code>python</code>, run this alternative:</p>
+<div class="code-block"><div class="code-toolbar"><span>Bash / terminal</span><button aria-label="Copy Bash / terminal code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-bash">python3 -m venv myenv_lab1</code></pre></div>
+<p>A virtual environment isolates your project's Python packages. If it breaks, you can delete and recreate it without affecting the system Python installation.</p>
+<blockquote>
+<p>Clarification: Unlike the package-reuse statement in the original notebook, a standard <code>venv</code> normally has its own installed packages. pip may reuse cached downloads, but packages generally need to be installed in each environment.</p>
+</blockquote>
+<figure><img alt="Create the virtual environment" class="guide-image" decoding="async" loading="lazy" src="python_installation_images/create-virtual-environment.png"/><figcaption>Create the virtual environment</figcaption></figure>
+<h3 id="activate-the-environment">Activate the environment</h3>
+<p><strong>Windows — Git Bash</strong></p>
+<div class="code-block"><div class="code-toolbar"><span>Bash / terminal</span><button aria-label="Copy Bash / terminal code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-bash">source myenv_lab1/Scripts/activate</code></pre></div>
+<p><strong>macOS / Linux — Bash or Zsh</strong></p>
+<div class="code-block"><div class="code-toolbar"><span>Bash / terminal</span><button aria-label="Copy Bash / terminal code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-bash">source myenv_lab1/bin/activate</code></pre></div>
+<h3 id="install-project-libraries">Install project libraries</h3>
+<p>Run the following command after activating the environment, with the original project's <code>requisites.txt</code> file in the current directory:</p>
+<div class="code-block"><div class="code-toolbar"><span>Bash / terminal</span><button aria-label="Copy Bash / terminal code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-bash">pip install -r requisites.txt</code></pre></div>
+</section>
+<section aria-labelledby="step-6" class="guide-section"><h2 id="step-6">6. Select the Jupyter Notebook kernel in VS Code</h2>
+<p>Click <strong>Select Kernel</strong> in your notebook.</p>
+<figure><img alt="Select Kernel" class="guide-image" decoding="async" loading="lazy" src="python_installation_images/select-kernel.png"/><figcaption>Select Kernel</figcaption></figure>
+<p>Click <strong>Python Environments</strong>.</p>
+<figure><img alt="Python Environments" class="guide-image" decoding="async" loading="lazy" src="python_installation_images/python-environments.png"/><figcaption>Python Environments</figcaption></figure>
+<p>Select your environment, <code>myenv_lab1</code>.</p>
+<figure><img alt="Select myenv_lab1" class="guide-image" decoding="async" loading="lazy" src="python_installation_images/select-environment.png"/><figcaption>Select myenv_lab1</figcaption></figure>
+</section>
+<section aria-labelledby="step-7" class="guide-section"><h2 id="step-7">7. Alternative commands when Python is not added to PATH (Windows)</h2>
+<p>Use the Windows Python launcher in PowerShell, if available.</p>
+<p>Check Python and pip:</p>
+<div class="code-block"><div class="code-toolbar"><span>PowerShell</span><button aria-label="Copy PowerShell code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-powershell">py --version
+py -m pip --version</code></pre></div>
+<p>Install virtualenv and upgrade pip:</p>
+<div class="code-block"><div class="code-toolbar"><span>PowerShell</span><button aria-label="Copy PowerShell code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-powershell">py -m pip install virtualenv
+py -m pip install --upgrade pip</code></pre></div>
+<p>Create the environment:</p>
+<div class="code-block"><div class="code-toolbar"><span>PowerShell</span><button aria-label="Copy PowerShell code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-powershell">py -m virtualenv myenvML</code></pre></div>
+<p>Activate it in PowerShell:</p>
+<div class="code-block"><div class="code-toolbar"><span>PowerShell</span><button aria-label="Copy PowerShell code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-powershell">.\myenvML\Scripts\activate</code></pre></div>
+<p>If PowerShell blocks activation because of the execution policy, the original guide provides this process-scoped command. Use it only if permitted by your organization's security policy, then retry activation.</p>
+<div class="code-block"><div class="code-toolbar"><span>PowerShell</span><button aria-label="Copy PowerShell code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-powershell">Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process</code></pre></div>
+<p>Install the libraries after activation:</p>
+<div class="code-block"><div class="code-toolbar"><span>PowerShell</span><button aria-label="Copy PowerShell code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-powershell">pip install -r requisites.txt</code></pre></div>
+</section>
+<section aria-labelledby="step-8" class="guide-section"><h2 id="step-8">8. Alternative activation using Command Prompt</h2>
+<p>To avoid the PowerShell execution-policy issue, use Command Prompt instead:</p>
+<ol>
+<li>In VS Code, press <code>Ctrl+Shift+P</code>.</li>
+<li>Search for <code>Terminal: Select Default Profile</code> and press Enter.</li>
+<li>Select <strong>Command Prompt</strong>.</li>
+<li>Close the current terminal and open a new terminal.</li>
+<li>Run:</li>
+</ol>
+<div class="code-block"><div class="code-toolbar"><span>Command Prompt</span><button aria-label="Copy Command Prompt code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-bat">.\myenvML\Scripts\activate.bat</code></pre></div>
+</section>
+<section aria-labelledby="step-9" class="guide-section"><h2 id="step-9">9. Exclude virtual environments from GitHub</h2>
+<p>Add the following entries to your project's <code>.gitignore</code> file (these are file contents, not terminal commands):</p>
+<div class="code-block"><div class="code-toolbar"><span>.gitignore</span><button aria-label="Copy .gitignore code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-gitignore">myenvML/
+myenvML1/</code></pre></div>
+</section>
+<section aria-labelledby="step-10" class="guide-section"><h2 id="step-10">10. Handling multiple Python versions (Windows)</h2>
+<p>List installed Python versions:</p>
+<div class="code-block"><div class="code-toolbar"><span>PowerShell</span><button aria-label="Copy PowerShell code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-powershell">py --list</code></pre></div>
+<p>List packages installed for Python 3.14:</p>
+<div class="code-block"><div class="code-toolbar"><span>PowerShell</span><button aria-label="Copy PowerShell code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-powershell">py -3.14 -m pip list</code></pre></div>
+<p>List packages installed for Python 3.12:</p>
+<div class="code-block"><div class="code-toolbar"><span>PowerShell</span><button aria-label="Copy PowerShell code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-powershell">py -3.12 -m pip list</code></pre></div>
+</section>
+<section aria-labelledby="step-11" class="guide-section"><h2 id="step-11">11. Export a Jupyter Notebook to HTML</h2>
+<p>Install <code>nbconvert</code> if needed. Do not rename an open <code>.ipynb</code> notebook directly to <code>.html</code> in VS Code.</p>
+<div class="code-block"><div class="code-toolbar"><span>Bash / terminal</span><button aria-label="Copy Bash / terminal code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-bash">pip install nbconvert</code></pre></div>
+<p>Convert the notebook using the original example below. Replace the path with your own notebook's path.</p>
+<div class="code-block"><div class="code-toolbar"><span>PowerShell</span><button aria-label="Copy PowerShell code" class="copy-button" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy</span></button></div><pre><code class="language-powershell">jupyter nbconvert --to html "C:\Users\kodan\Documents\DeepLearning\Assignment_1_Tiny_CNN.ipynb"</code></pre></div>
+<p>This produces <code>Assignment_1_Tiny_CNN.html</code> alongside the original notebook, with its cells and saved outputs rendered for viewing in a browser.</p>
+</section>
+      <footer><span>Python Installation Guide</span><a href="#top">Back to top ↑</a></footer>
+    </main>
+  </div>
+  <div class="copy-status" role="status" aria-live="polite" aria-atomic="true" id="copy-status"></div>
+</body>
+</html>
